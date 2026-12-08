@@ -1,3 +1,29 @@
+<h4> <b>12/5/2026</b> </h4>
+<p>
+    Who needs a plan?
+<p>
+<h4> <b>12/4/2026</b> </h4>
+<p>
+    Today was very stressful. I probably shouldn't talk too many specifics. Long story short, before our team meeting this morning, the team leads were in some division meeting. The division lead basically told the entire division to consider our current status as "in crisis", and that every developer would have to fix one QA note today and one by Monday 8 AM. So... implicitly every developer must work the weekend. And then afterwards every developer would be expected to solve four QA notes a week. the team was not happy to be informed over this Friday morning, obviously. I was just stressed because I wasn't sure if I counted, because I'm still in training. Luckily, I asked my TL about it afterwards, and he told me I didn't have to work over the weekend, and I should still prioritize my training tasks. But then later a different TL on thet team who was managing this whole initiative for our team (not an enviable task) messaged me asking what QA notes I was planning on working on over the weekend. So I asked my boss what to do, there was some back-and-forth, and then it was all resolved. But I was in suspense for quite a bit.
+</p>
+<p>
+    So, pretty stressful. But, I shouldn't complain too much. Since I actually am technically unaffected. I'm just nervous about the future. How long will this condition last? Eventually I <em>will</em> have to be meeting these metrics. But I feel like I still don't know what I'm doing. So that makes me quite nervous.
+</p>
+<p>
+    But, at 5 PM, instead of leaving right away, I went to this art fair that the company was having. It was billed in the email that was sent out as a staff art fair. It ended up being pretty cool. It was in the big main hall, coinciding with a family movie night, so it was very packed. Like, shoulder-to-shoulder, and the tables were like small convention tables. It was just like CMU's ScottyCon, but with this company's staff as the artists. It was cool. I got some cutting board butter, to take care of my future cutting boards better. I spent a couple hundred bucks on wall art (I got three cool papercraft deer pieces that I had a vision for on my wall. They would look cool in series I think. I'll put a picture here once I've hung those up). It was a lot, but in a way it's a kind of networking opportunity. And I like investing in art. Someone was selling <em>Limbus Company</em> merch. I got a very cursed Sinclair <em>Home Alone</em> print that I plan on mailing to friend. I got a number of prints that I plan on mailing to various friends.
+</p>
+<p>
+    I know I started this entry today by saying it was stressful. And it was. But seeing as my stress is really just arising from my own inability to act on the current broader situation, such nervous energy transformed into a kind of mania during the company art fair as I was shopping. I was reminded of how much I like conventions. Then I remembered that Midwest FurFest is happening this weekend. I've only ever been to Anthrocon. I'd heard of MFF, but it always felt too far away, and I always figured it would be a con I'd like to try to go to once I had both financial security and enough time off established to travel. The company art fair felt like a nice sort of consolation for missing out while I've been seeing posts about the convention online.
+</p>
+<p>
+    But I got to thinking: where actually is MFF? So I looked it up real quick. Turns out it's in Chicago. And when I map driving directions to the convention center from my place, it's only two hours away. That's so driveable. I have a car. I have money from my first couple paychecks. I don't need to work this weekend while the rest of my team does. It would be so doable for me to just... go.
+</p>
+<p>
+    So I registered for weekend tickets. I am going to drive to Chicago tomorrow. I am not thinking about the current state of my company. This is very exciting. I've never really driven "long" distance before. But this should be so doable. While I was talking to my friends about this, one of them offered to let me crash at her place there, because she happens to live in the city. It's so serendipitous. I'm quite exciting, obviously.
+</p>
+<p>
+    Just gotta start driving tomorrow morning.
+</p>
 <h4> <b>11/27/2026</b> </h4>
 <p>
 
@@ -29,6 +55,11 @@
 <h4> <b>11/21/2026</b> </h4>
 <p>
     Been playing <em>GTA VI</em> more. It's very interesting.
+</p>
+<h4> <b>11/17/2026</b> </h4>
+<p>
+    App camp begins today.
+    [TODO: BACKFILL]
 </p>
 <h4> <b>11/16/2026</b> </h4>
 <p>
