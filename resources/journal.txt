@@ -1,6 +1,22 @@
+<h4> <b>12/13/2026</b> </h4>
+<p>
+    Playing through <em>Sea of Sorrow</em>. Cleaning my apartment some.
+</p>
+<h4> <b>12/12/2026</b> </h4>
+<p>
+    A bit depressed today. I really want to set up a regular weekly meeting for my main personal project, but I just feel like it's hard to be taken seriously. I feel quite off and terrible right now. I did go to Costco though. I got some beers. I got this mixed pack, which contained these Christmas-themed beer that had an extremely offputting chocolate taste mixed with beer. Very unpleasant.
+</p>
+<h4> <b>12/11/2026</b> </h4>
+<p>
+    <em>Path of Exile 2</em> and <em>Sea of Sorrow</em> are out today. Also PH* got a major update today, I found out. I played PoE 2 with some friends. And I played SoS by myself. Lots of good content today. Had two work classes about meeting that were basically about holding meetings. Feeling inspired to set up more structured meeting in my life related to my projects.
+</p>
+<h4> <b>12/10/2026</b> </h4>
+<p>
+    Relatively bored today. Passed out in the evening for a bit.
+</p>
 <h4> <b>12/9/2026</b> </h4>
 <p>
-    Chopping down tasks.
+    Chopping down tasks. Saw an email this morning, my company released an internal AI DLG assessment tool for cloud code. And it's being called [MyName][#]. The subject line for the email was just "Agentic code review with [MyName][#]". That was a surprising thing to see without context at 7:30 AM this morning. I don't know why it's called that.
 </p>
 <h4> <b>12/8/2026</b> </h4>
 <p>
@@ -91,9 +107,36 @@
 <p>
     Just gotta start driving tomorrow morning.
 </p>
+<h4> <b>12/3/2026</b> </h4>
+<p>
+    Had my little design meeting. I think it went well! My remote desktop broke, so I couldn't use my computer to show what I wanted to. But I tried to just not mention it and just discuss the things. I think I got everyone to roughly agree with / understand what was going on. And I got a clearer understanding of their priorities and what they're looking out for. One of them did seemingly reverse his decision later on his approval with a comment... but he's just a very... detail-oriented person. I think I just need to remind him of the scope-concessions we're making. But regardless, it went alright, I think!
+</p>
+<h4> <b>12/2/2026</b> </h4>
+<p>
+    To figure out this design thing, I've scheduled a meeting to discuss it face-to-face with all these people. I hope that it will make things resolve quicker. But I have no idea what I'm doing and I am terrified.
+</p>
+<h4> <b>12/1/2026</b> </h4>
+<p>
+    Happy December!
+</p>
+<p>
+    Just chugging along.
+</p>
+<h4> <b>11/30/2026</b> </h4>
+<p>
+    Monday. More training classes. This current thing my boss assigned me to work on is turning out more complicated than I figured. I wrote a design and added some relevant people as reviewers. Now there's more conversation about the complexities than I figured there would be... what to do, what to do.
+</p>
+<h4> <b>11/29/2026</b> </h4>
+<p>
+    Sunday sunday. Discovered that Aseprite has a magic wand tool. It works great. Perfect for a little side thing I'm doing. Huge fan.
+</p>
+<h4> <b>11/28/2026</b> </h4>
+<p>
+    Saw a Youtube Short video of this new game, <em>At Fate's End</em>. It's by the people who did <em>Spiritfarer</em>. It looks super cool, I gotta check it out. Also the studio behind those games has one of those "we're not actively hiring right now, but feel free to toss us an application". Their website is really hopecore. I might as well apply on their site. I just gotta cleanup my resume again first. That'll be... on the backburner... for whenever...
+</p>
 <h4> <b>11/27/2026</b> </h4>
 <p>
-
+    Half-and-half remote work/vacation day today for me. Didn't really want to go back into office for one day right after Thanksgiving. Pretty chill day (I didn't really get much work done remotely... my remote desktop connection broke. but uh... I did think about what I need to do.)
 </p>
 <h4> <b>11/26/2026</b> </h4>
 <p>
@@ -123,10 +166,21 @@
 <p>
     Been playing <em>GTA VI</em> more. It's very interesting.
 </p>
+<h4> <b>11/20/2026</b> </h4>
+<p>
+    More app camp. Finished the quiz.
+</p>
+<h4> <b>11/19/2026</b> </h4>
+<p>
+    App Camp 2. Getting PQA responses from my mentor I can't stop thinking about during this very dry training camp. Feel very frantic. But it should all be addressable. Agh!
+</p>
+<h4> <b>11/18/2026</b> </h4>
+<p>
+    Not much notable today.
+</p>
 <h4> <b>11/17/2026</b> </h4>
 <p>
-    App camp begins today.
-    [TODO: BACKFILL]
+    App camp begins today. Not the most exhilirating thing. Main thing to report: one of the trainers, did something accidentally and I found the concept of it to be a very funny bit. She was going through some review quiz questions, and she reading out the multiple choice answer options. When she read out the one that was right, she tried to do that *cough cough* thing to indicate that that was the answer. But rather than giving a subtle, off-handed cough, she accidentally did this wet, wracking cough. It really tickled me. that is all.
 </p>
 <h4> <b>11/16/2026</b> </h4>
 <p>
